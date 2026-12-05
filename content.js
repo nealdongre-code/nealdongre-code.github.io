@@ -11,7 +11,7 @@ window.PORTFOLIO = {
   about:
     "Results-oriented, creative in-house lawyer with over 20 years of combined legal, business, and leadership experience. Seeking opportunities to deploy deep legal experience combined with technology training and skill set to redefine the legal industry.",
   github: "https://github.com/nealdongre-code",
-  linkedin: "", // Add your full LinkedIn profile URL if you'd like it displayed.
+  linkedin: "https://www.linkedin.com/in/nealdongre",
   email: "",    // Add a public contact email if you'd like it displayed.
   projects: [
     {
