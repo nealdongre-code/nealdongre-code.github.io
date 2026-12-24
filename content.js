@@ -15,6 +15,17 @@ window.PORTFOLIO = {
   email: "",    // Add a public contact email if you'd like it displayed.
   projects: [
     {
+      title: "Contract Review Assistant",
+      category: "Contract review / AI tools",
+      description:
+        "An AI-powered tool that reviews contracts against a playbook written in plain English, flags issues with suggested fixes, and drafts a summary email from only the issues you select. The demo uses fictional contracts and example results; add your own Claude API key to run live reviews.",
+      repo: "https://github.com/nealdongre-code/contract-review-assistant",
+      demo: "https://nealdongre-code.github.io/contract-review-assistant/",
+      tags: ["Legal tech", "Generative AI", "Web app"],
+      visible: true,
+      featured: true
+    },
+    {
       title: "Litigation Hold Manager",
       category: "Legal operations / Workflow software",
       description:
